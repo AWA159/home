@@ -4,105 +4,109 @@
 <meta charset="utf-8">
 <title>awa</title>
 <style>
-   body {
-       margin: 0;
-       padding: 0;
-   }
-   video {
-       position: fixed;
-       top: 0;
-       left: 0;
-       min-width: 100%;
-       min-height: 100%;
-       object-fit: cover; 
-       z-index: -1; 
-   }
-   
-   .center {
-       text-align: center; 
-   }
-   #header {
-       width: 100%;          
-       margin: 0;            
-       padding: 10px 0;      
-       background-color: rgba(228, 203, 9, 0.308); 
-   }
-  
-   #header h1 {
-       margin: 0;            
-       background: transparent; 
-       font-size: 24px;     
-       font-weight: bold;
-   }
-  
-   #container {
-       width: 100%; 
-       margin: 0;    
-       font-size: 0; 
-   }
-   
-  
-   #menu {
-       padding: 0 10px; 
-       background-color: #d5ec0251;
-       height: 1000px;
-       width: 25%;
-       float: left;
-       box-sizing: border-box; 
-       font-size: 16px; 
-   }
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url("aaa.png");
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+    background-size: cover; 
+    background-position: center; 
+}
 
-   
-   #content {
-       background-color: #81807151;
-       height: 1000px;
-       width: 75%;
-       float: left;
-       box-sizing: border-box; 
-       font-size: 16px; 
-   }
+.center {
+    text-align: center; 
+}
+
+#header {
+    width: 100%;          
+    margin: 0;            
+    padding: 10px 0;      
+    background-color: rgba(228, 203, 9, 0.308); 
+    position: relative; 
+    z-index: 10;
+}
+
+#header h1 {
+    margin: 0;            
+    background: transparent; 
+    font-size: 24px;     
+    font-weight: bold;
+    color: #333; 
+}
+
+#container {
+    width: 100%; 
+    margin: 0;    
+    font-size: 0; 
+    position: relative;
+    z-index: 5;
+}
+
+#menu {
+    padding: 20px 10px; 
+    background-color: rgba(213, 236, 2, 0.51); 
+    min-height: calc(100vh - 60px); 
+    width: 25%; 
+    float: left;
+    box-sizing: border-box; 
+    font-size: 16px; 
+    color: #333;
+}
+
+#content {
+    background-color: rgba(129, 128, 113, 0.51); 
+    min-height: calc(100vh - 60px); 
+    width: 75%; 
+    float: left;
+    box-sizing: border-box; 
+    font-size: 16px; 
+    color: #fff; 
+    padding: 0 10px; 
+}
 
 
-   a:link {
-       color: rgb(249, 96, 2);
-       text-decoration: none;
-   }
-   a:visited {
-       color: rgb(246, 234, 3);
-   }
-   a:hover {
-       color: red;
-   }
-   a:active {
-       color: green;
-   }
+a:link {
+    color: rgb(249, 96, 2);
+    text-decoration: none;
+    font-weight: bold;
+}
+a:visited {
+    color: rgb(246, 234, 3);
+}
+a:hover {
+    color: red;
+    text-decoration: underline;
+}
+a:active {
+    color: green;
+}
+
+
+
 </style>
 <meta http-equiv="refresh" content="30">
 </head>
 <body>
+
+    <div id="header">
+        <h1 class="center">welcome you!</h1>
+    </div>
+
     <div id="container">
-
-        <div id="header">
-            <h1 class="center">welcome you!</h1>
-        </div>
-
-        
         <div id="menu">
             <b>菜单</b><br>
-            问卷1<br>
+            <a href="#">问卷1</a><br> 
             暂无<br>
             暂无
         </div>
 
         <div id="content">
-            <div class="center" style="margin: 20px 0;">
-        <a href="https://ys.mihoyo.com/" target="_blank"><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>不要点这不是超链接</a>
-    </div>
+            <div class="center" style="margin: 50px 0;">
+                <a href="https://ys.mihoyo.com/" target="_blank">不要点这不是超链接</a>
+            </div>
         </div>
     </div>
 
-    <video src="beijing.mp4" autoplay loop muted></video>
-
-    
 </body>
 </html>
